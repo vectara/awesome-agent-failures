@@ -16,6 +16,9 @@ This directory contains tools specifically designed to detect, monitor, and miti
 ### Failure Reproduction & Post-Incident Analysis
 - **[OrcaReplay](orcareplay.md)** - Records an agent run at the provider boundary and replays it offline; fork from any step onto another model
 
+### Static Analysis & Prevention
+- **[Trustabl Agent Reliability Analyzer](trustabl-agent-reliability-analyzer.md)** - Deterministic static scanner that finds tool-use, termination and scope defects in agent code before it runs, then applies suggested fixes
+
 ## 🚀 Quick Start Guide
 
 ### For Tool Hallucination
@@ -43,6 +46,7 @@ This directory contains tools specifically designed to detect, monitor, and miti
 | Phoenix | All modes | Self-hosted/Cloud | Free/Paid | Yes |
 | TruLens | All modes | Self-hosted/Enterprise | Free/Paid | No |
 | OrcaReplay | Post-hoc reproduction of any mode | Self-hosted CLI | Free (Apache-2.0) | No (offline replay) |
+| Trustabl Agent Reliability Analyzer | Tool Use, Verification & Termination, Scope Containment, Prompt Injection | Local CLI / CI / MCP server | Free (Apache-2.0) | No (pre-deployment static analysis) |
 
 ## 🛠️ Implementation Examples
 
