@@ -12,6 +12,16 @@ Incorrect tool use occurs when AI agents select the wrong tools for tasks, or pr
 
 ## Real-World Examples
 
+### Coding Agent Exhausts GitHub Actions Quota (Reported March 2026)
+
+**Scenario**: A coding agent was working on a failing continuous integration (CI) pipeline in a monorepo.
+
+**Failure**: The agent pushed individual changes and used each GitHub Actions result to decide what to try next. The operator reports that the monthly quota ran out after eight or more iterations.
+
+**Impact**: Every project in the monorepo lost CI for the rest of the billing cycle.
+
+**Source**: [When Agents Fail, Case 5](https://travisbreaks.org/transmissions/057-when-agents-fail/#case-5-ci-quota-exhaustion) ([case study](../case-studies/coding-agent-ci-quota-exhaustion.md))
+
 ### ChatGPT Cross Plugin Request Forgery (May 2023)
 
 **Scenario**: ChatGPT plugins (beta) let users enable several third-party plugins in one conversation, such as the WebPilot browsing plugin and Zapier connected to the user's Gmail.
