@@ -156,6 +156,7 @@ AI agents fail in predictable ways. This repository documents known failure mode
 - [Measuring Hallucinations in RAG Systems](https://www.vectara.com/blog/measuring-hallucinations-in-rag-systems) - Introduction to Hallucination Evaluation Model (HHEM).
 - [Automating Hallucination Detection](https://www.vectara.com/blog/automating-hallucination-detection-introducing-vectara-factual-consistency-score) - FICO-like scoring for LLM factual consistency.
 - [Postmortem: the agent that spent $200 retrying a 400](https://loopandretry.github.io/posts/postmortem-200-dollars-retrying-a-400/) - An incident teardown of an overnight retry storm: why retryability is a property of the specific error, not a default you apply to all of them.
+- [AI Chatbot Human Handoff Index, December 2026](https://botlookout.com/ai-chatbot-human-handoff-index?utm_source=github-agent-failures&utm_medium=github&utm_campaign=botlookout) - Support AI agents at 30 companies were asked how to reach a real person; 14 of 19 readable replies named a concrete way, with method, limits and word-for-word replies.
 
 #### Conferences & Workshops
 - [Technical AI Safety Conference 2024](https://tais2024.cc/) - 18 talks from Anthropic, DeepMind, and CAIS researchers.
