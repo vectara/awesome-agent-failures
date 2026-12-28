@@ -12,6 +12,7 @@ This directory contains tools specifically designed to detect, monitor, and miti
 - **[LangSmith](langsmith.md)** - Comprehensive LLM observability platform
 - **[Phoenix by Arize](phoenix-arize.md)** - Built-in agent evaluation tools
 - **[TruLens](trulens.md)** - LLM application evaluation and tracking
+- **[LLM Skill Factory](llm-skill-factory.md)** - Eval harness that measures whether a SKILL.md changes model results (base vs. base + skill, bootstrap 95% CI)
 
 ### Failure Reproduction & Post-Incident Analysis
 - **[OrcaReplay](orcareplay.md)** - Records an agent run at the provider boundary and replays it offline; fork from any step onto another model
@@ -43,6 +44,7 @@ This directory contains tools specifically designed to detect, monitor, and miti
 | Phoenix | All modes | Self-hosted/Cloud | Free/Paid | Yes |
 | TruLens | All modes | Self-hosted/Enterprise | Free/Paid | No |
 | OrcaReplay | Post-hoc reproduction of any mode | Self-hosted CLI | Free (Apache-2.0) | No (offline replay) |
+| LLM Skill Factory | Skill regressions (base vs. base + skill) | Self-hosted CLI/UI | Free (MIT) | No |
 
 ## 🛠️ Implementation Examples
 
