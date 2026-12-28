@@ -15,6 +15,7 @@ This directory contains tools specifically designed to detect, monitor, and miti
 
 ### Failure Reproduction & Post-Incident Analysis
 - **[OrcaReplay](orcareplay.md)** - Records an agent run at the provider boundary and replays it offline; fork from any step onto another model
+- **[agent-incidenttest](agent-incidenttest.md)** - Checks agent permission settings against the commands from real incidents
 
 ## 🚀 Quick Start Guide
 
@@ -43,6 +44,7 @@ This directory contains tools specifically designed to detect, monitor, and miti
 | Phoenix | All modes | Self-hosted/Cloud | Free/Paid | Yes |
 | TruLens | All modes | Self-hosted/Enterprise | Free/Paid | No |
 | OrcaReplay | Post-hoc reproduction of any mode | Self-hosted CLI | Free (Apache-2.0) | No (offline replay) |
+| agent-incidenttest | Scope / containment (destructive commands) | Self-hosted CLI | Free (Apache-2.0) | No (static check) |
 
 ## 🛠️ Implementation Examples
 
